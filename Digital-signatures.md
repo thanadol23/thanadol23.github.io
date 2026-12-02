@@ -62,3 +62,6 @@ It does not provide confidentiality.
 
 - [ISC2 CISSP Student Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary)
 - [NIST Computer Security Resource Center Glossary](https://csrc.nist.gov/glossary/term/digital_signature)
+- ---
+permalink: /Digital-signatures/
+---
