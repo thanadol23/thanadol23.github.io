@@ -1,3 +1,7 @@
+---
+permalink: /Profile/
+---
+
 # Thanadol Onsri
 
 ![รูปโปรไฟล์ของ Thanadol Onsri](images/IMG_8307.JPG)
