@@ -20,6 +20,5 @@ permalink: /Profile/
 ## ผลงาน
 
 - [Digital Signatures](../Digital-signatures/) — สรุปวิธีใช้ลายเซ็นดิจิทัลเพื่อยืนยันผู้ส่งและตรวจสอบว่าข้อความถูกแก้ไขหรือไม่
-- [Read-der System](https://github.com/thanadol23/read-der-system) — โปรเจกต์กลุ่มออกแบบระบบจองห้องอ่านหนังสือและจัดการห้องสมุด ผมร่วมวิเคราะห์ความต้องการและจัดทำแผนภาพระบบ
 
 [ดูผลงานอื่น ๆ บน GitHub ของผม](https://github.com/thanadol23)
