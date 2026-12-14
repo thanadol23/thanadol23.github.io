@@ -7,7 +7,7 @@ permalink: /Profile/
 > **Computer Science Student at Kasetsart University, Sriracha Campus**  
 > I’m interested in network and cloud security.
 
-![รูปโปรไฟล์ของ Thanadol Onsri](images/IMG_8307.JPG)
+![รูปโปรไฟล์ของ Thanadol Onsri](../img/profile.jpg)
 
 ## เกี่ยวกับผม
 
