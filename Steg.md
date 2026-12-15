@@ -10,4 +10,4 @@ permalink: /Steg.html
 
 ![การ์ดคริสต์มาสและปีใหม่ 2027](./img/Thanadol-Christmas-2027.png)
 
-[เปิดการ์ดไฟล์ PNG](./img/Thanadol-Christmas-2027.png) · [ดูโปรไฟล์](/Profile/)
+[เปิดการ์ดไฟล์ PNG](./img/Thanadol-Christmas-2027.png) · [ดูโปรไฟล์](/Profile)

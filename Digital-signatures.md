@@ -1,9 +1,9 @@
 ---
 title: Thanadol Onsri
-permalink: /Digital-signatures/
+permalink: /Digital-signatures.html
 ---
 
-# [Thanadol Onsri](/Profile/)
+# [Thanadol Onsri](/Profile)
 
 # Digital signatures
 

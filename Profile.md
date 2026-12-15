@@ -1,5 +1,5 @@
 ---
-permalink: /Profile/
+permalink: /Profile.html
 ---
 
 # Hi there, I’m Thanadol 👋
@@ -7,7 +7,7 @@ permalink: /Profile/
 > **Computer Science Student at Kasetsart University, Sriracha Campus**  
 > I’m interested in network and cloud security.
 
-![รูปโปรไฟล์ของ Thanadol Onsri](../img/profile.jpg)
+![รูปโปรไฟล์ของ Thanadol Onsri](./img/profile.jpg)
 
 ## เกี่ยวกับผม
 
@@ -22,7 +22,7 @@ permalink: /Profile/
 
 ## ผลงาน
 
-- [การ์ดคริสต์มาสและปีใหม่ 2027](../Steg) — ซ่อนข้อความในภาพการ์ดด้วยเทคนิค Steganography
-- [Digital Signatures](../Digital-signatures/) — สรุปวิธีใช้ลายเซ็นดิจิทัลเพื่อยืนยันผู้ส่งและตรวจสอบว่าข้อความถูกแก้ไขหรือไม่
+- [การ์ดคริสต์มาสและปีใหม่ 2027](./Steg) — ซ่อนข้อความในภาพการ์ดด้วยเทคนิค Steganography
+- [Digital Signatures](./Digital-signatures) — สรุปวิธีใช้ลายเซ็นดิจิทัลเพื่อยืนยันผู้ส่งและตรวจสอบว่าข้อความถูกแก้ไขหรือไม่
 
-[ดูผลงานทั้งหมด](../) · [GitHub ของผม](https://github.com/thanadol23)
+[ดูผลงานทั้งหมด](./) · [GitHub ของผม](https://github.com/thanadol23)
