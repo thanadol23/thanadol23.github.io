@@ -30,29 +30,29 @@ permalink: /Integrity-checking
    1596dc5fabfc20ecf1aefcddb99ba09ce73e44564eeba36ee725c49b59aa4511  Thanadol.txt
    ```
 
-4. เขียนข้อความ `Thanadol` ทับข้อความเดิม
+4. เขียนข้อความ `Error` ทับข้อความเดิม
 
    ```bash
-   echo Thanadol > Thanadol.txt
+   echo Error > Thanadol.txt
    ```
 
-5. คำนวณค่า SHA-256 อีกครั้งหลังแก้ไข
-
-   ```console
-   $ sha256sum Thanadol.txt
-   639dba97e3e2a999dd8bec30ac35b0da8208ea4c2ef98ee697fc9eb531447f9e  Thanadol.txt
-   ```
-
-6. ตรวจสอบข้อความล่าสุดในไฟล์
+5. ตรวจสอบข้อความล่าสุดในไฟล์
 
    ```console
    $ cat Thanadol.txt
-   Thanadol
+   Error
+   ```
+
+6. คำนวณค่า SHA-256 อีกครั้งหลังแก้ไข
+
+   ```console
+   $ sha256sum Thanadol.txt
+   cd81d27b8db3fb3ef7ef2e9725a638fc423420387086ba280faa9330e913779b  Thanadol.txt
    ```
 
 ## ผลการทดลอง
 
-เมื่อเปลี่ยนข้อความจาก `KUSRC` เป็น `Thanadol` ค่า SHA-256 เปลี่ยนไปแม้ชื่อไฟล์จะเหมือนเดิม การเปรียบเทียบค่าแฮชทั้งสองครั้งจึงช่วยตรวจพบการเปลี่ยนแปลงของเนื้อหาไฟล์ได้
+เมื่อเปลี่ยนข้อความจาก `KUSRC` เป็น `Error` ค่า SHA-256 เปลี่ยนไปแม้ชื่อไฟล์จะเหมือนเดิม การเปรียบเทียบค่าแฮชทั้งสองครั้งจึงช่วยตรวจพบการเปลี่ยนแปลงของเนื้อหาไฟล์ได้
 
 ## ภาพหลักฐานการทดลอง
 
