@@ -51,12 +51,12 @@ Firewall เป็น **Technical Control** ที่ทำหน้าที่
 
 ![สมาชิกกลุ่มทั้งสี่คนในห้องเรียน](./img/firewall-team.jpg)
 
-| No. | ชื่อ - นามสกุล | รหัสนักศึกษา | GitHub | Firewall |
-|:---:|:---|:---:|:---:|:---:|
-| 01 | [Thanodol Onsri](/Profile) | 6730200162 | [thanadol23](https://github.com/thanadol23) | [Firewall](/Firewall) |
-| 02 | Peeranut Thongkon | 6730200278 | — | — |
-| 03 | Ruchirada Iamraksa | 6730200316 | — | — |
-| 04 | Naiyanan Baithed | 6730200588 | — | — |
+| No. | ชื่อ - นามสกุล | รหัสนักศึกษา | GitHub | Firewall | CCTV |
+|:---:|:---|:---:|:---:|:---:|:---:|
+| 01 | [Thanadol Onsri](/Profile) | 6730200162 | [thanadol23](https://github.com/thanadol23) | [Firewall](/Firewall) | — |
+| 02 | Peeranut Thongkon | 6730200278 | — | — | — |
+| 03 | Ruchirada Iamraksa | 6730200316 | [ruchiradai-alt](https://github.com/ruchiradai-alt) | — | [CCTV](https://ruchiradai-alt.github.io/CCTV) |
+| 04 | Naiyanan Baithed | 6730200588 | — | — | — |
 
 ---
 
