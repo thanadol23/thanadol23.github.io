@@ -51,10 +51,10 @@ Firewall เป็น **Technical Control** ที่ทำหน้าที่
 
 | No. | ชื่อ - นามสกุล | รหัสนักศึกษา | GitHub | Firewall | CCTV |
 |:---:|:---|:---:|:---:|:---:|:---:|
-| 01 | [Thanadol Onsri](/Profile) | 6730200162 | [thanadol23](https://github.com/thanadol23) | [Firewall](/Firewall) | — |
-| 02 | Peeranut Thongkon | 6730200278 | — | — | — |
-| 03 | Ruchirada Iamraksa | 6730200316 | [ruchiradai-alt](https://github.com/ruchiradai-alt) | — | [CCTV](https://ruchiradai-alt.github.io/CCTV) |
-| 04 | Naiyanan Baithed | 6730200588 | — | — | — |
+| 01 | [Thanadol Onsri](/Profile) | 6730200162 | [thanadol23](https://github.com/thanadol23) | [Firewall](https://thanadol23.github.io/Firewall) | [CCTV](https://ruchiradai-alt.github.io/CCTV) |
+| 02 | Peeranut Thongkon | 6730200278 | — | [Firewall](https://thanadol23.github.io/Firewall) | [CCTV](https://ruchiradai-alt.github.io/CCTV) |
+| 03 | Ruchirada Iamraksa | 6730200316 | [ruchiradai-alt](https://github.com/ruchiradai-alt) | [Firewall](https://thanadol23.github.io/Firewall) | [CCTV](https://ruchiradai-alt.github.io/CCTV) |
+| 04 | Naiyanan Baithed | 6730200588 | — | [Firewall](https://thanadol23.github.io/Firewall) | [CCTV](https://ruchiradai-alt.github.io/CCTV) |
 
 ---
 
