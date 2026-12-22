@@ -51,13 +51,16 @@ Firewall เป็น **Technical Control** ที่ทำหน้าที่
 
 ---
 
-## สมาชิกภายในกลุ่ม
+## สมาชิกภายในกลุ่ม Zero2one2
 
 ![สมาชิกกลุ่มทั้งสี่คนในห้องเรียน](./img/firewall-team.jpg)
 
 | No. | ชื่อ - นามสกุล | GitHub | Firewall |
 |:---:|:---|:---:|:---:|
-| 01 | [Thanadol Onsri](/Profile) | [thanadol23](https://github.com/thanadol23) | [Firewall](/Firewall.html) |
+| 01 | [Thanodol Onsri](/Profile) | [thanadol23](https://github.com/thanadol23) | [Firewall](/Firewall) |
+| 02 | Peeranut Thongkon | — | — |
+| 03 | Ruchirada Iamraksa | — | — |
+| 04 | Naiyanan Baithed | — | — |
 
 ---
 
