@@ -1,0 +1,16 @@
+name: Cancel stalled Pages publication
+on:
+  push:
+    branches: [codex/pages-recovery-f4d54b9]
+    paths: [.github/workflows/cancel-stalled-pages.yml]
+permissions:
+  pages: write
+jobs:
+  cancel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Cancel stalled Pages deployment f4d54b9
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST repos/thanadol23/thanadol23.github.io/pages/deployments/f4d54b95b2e6b042a710c8ab6293189896be2270/cancel
