@@ -47,10 +47,6 @@ Firewall เป็น **Technical Control** ที่ทำหน้าที่
 
 ---
 
-[อ่านบทความที่เกี่ยวข้อง: Antivirus →](https://kimitomx.github.io/antivirus)
-
----
-
 ## สมาชิกภายในกลุ่ม Zero2one2
 
 ![สมาชิกกลุ่มทั้งสี่คนในห้องเรียน](./img/firewall-team.jpg)
